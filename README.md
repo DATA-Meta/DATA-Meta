@@ -18,6 +18,8 @@
 Data Analyst & AI at Third Eye HR (previously Euro Links GmbH), now focused on  **data science and machine learning**. I build end-to-end solutions: data pipelines with SQL and PySpark, **business intelligence** dashboards in Power BI and Tableau, and **ML and LLM applications**, from churn and price prediction to a production-style agentic RAG system.  
 Currently completing an MSc in Data Science at Arden University Berlin, with an MBA (Distinction) from Edinburgh Napier University.
 
+Currently working with PySpark in my MSc AI & Cloud Computing module.
+
 ---
 
 ## Skills and Tools
