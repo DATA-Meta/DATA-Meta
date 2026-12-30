@@ -113,6 +113,7 @@ Currently working with PySpark in my MSc AI & Cloud Computing module.
 - End-to-end ML workflows  
 - Data visualization techniques  
 - Pandas and EDA through the Codanics mentorship program  
+- Agentic AI and RAG evaluation
 
 ---
 
