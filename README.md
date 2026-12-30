@@ -1,4 +1,4 @@
-<h1 align="left">Hey 👋 I'm Muhammad usman Khan !</h1>
+<h1 align="left">Hey 👋 I'm Muhammad Usman Khan !</h1>
 
 <img align="right" height="100" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTRycWM3bDFwODA4bXNoemFoa3h6ZGgza3ptc25rNjRuMHNxcnl6bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MPOp0rmUUEKfcvFckS/giphy.gif" />
 
@@ -15,7 +15,7 @@
 
 **Muhammad Usman Khan** · Data Scientist & Data Analyst based in Berlin · 🌐 **[Portfolio: data-meta.github.io](https://data-meta.github.io)**
 
-I have about 9 years of analytics experience across Pakistan, the UK and Germany, and I'm now focused on **data science and machine learning**. I build end-to-end solutions: data pipelines with SQL and PySpark, **business intelligence** dashboards in Power BI and Tableau, and **ML and LLM applications**, from churn and price prediction to a production-style agentic RAG system.  
+Data Analyst & AI at Third Eye HR (previously Euro Links GmbH), now focused on  **data science and machine learning**. I build end-to-end solutions: data pipelines with SQL and PySpark, **business intelligence** dashboards in Power BI and Tableau, and **ML and LLM applications**, from churn and price prediction to a production-style agentic RAG system.  
 Currently completing an MSc in Data Science at Arden University Berlin, with an MBA (Distinction) from Edinburgh Napier University.
 
 ---
